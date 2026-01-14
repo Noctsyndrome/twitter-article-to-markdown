@@ -78,3 +78,22 @@ Article content goes here...
 ## Notes
 - The script uses a headless browser, so it may take a few seconds to load the page.
 - Ensure you have a stable internet connection.
+
+## Gemini Skill
+
+This project includes a pre-packaged skill for AI coding assistants (Gemini/Antigravity). The skill is located at `skills/twitter-article-to-markdown/`.
+
+### Installation
+
+Copy the `skills/twitter-article-to-markdown` folder to your Gemini skills directory:
+- **Windows**: `C:\Users\<user>\.gemini\antigravity\skills\`
+- **macOS/Linux**: `~/.gemini/antigravity/skills/`
+
+### Usage with AI Assistant
+
+Once installed, simply ask your AI assistant:
+- "请帮我下载这篇 Twitter 文章：[URL]"
+- "Save this tweet to markdown: [URL]"
+- "Download this X article: [URL]"
+
+The AI will automatically use the skill to fetch and save the article.
